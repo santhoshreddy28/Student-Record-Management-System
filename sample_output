@@ -1,0 +1,20 @@
+===== STUDENT RECORD MANAGEMENT SYSTEM =====
+
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Exit
+
+Enter Choice: 1
+
+Enter Student ID: 101
+Enter Student Name: Santhosh
+Enter Marks: 92
+
+Student Added Successfully!
+
+Enter Choice: 2
+
+Student Records:
+ID: 101, Name: Santhosh, Marks: 92.0
